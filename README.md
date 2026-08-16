@@ -8,6 +8,10 @@ An end-to-end data analytics project demonstrating data extraction, data cleanin
 
 <img width="1305" height="729" alt="dashboard_overview (1)" src="https://github.com/user-attachments/assets/793ed7d9-ff21-43b9-a0a6-3828f31268bf" />
 
+Ahmedabad city performance
+<img width="1307" height="731" alt="dashboard_overview (2)" src="https://github.com/user-attachments/assets/87ebb418-cd88-45df-8116-896db71a0e1e" />
+
+
 ---
 
 ## 🚀 Project Overview
