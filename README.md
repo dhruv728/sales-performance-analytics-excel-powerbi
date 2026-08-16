@@ -7,6 +7,7 @@ An end-to-end data analytics project demonstrating data extraction, data cleanin
 ## 📸 Dashboard Preview
 
 ![Dashboard Overview](images/dashboard_overview (1).png)
+<img width="1305" height="729" alt="dashboard_overview (1)" src="https://github.com/user-attachments/assets/793ed7d9-ff21-43b9-a0a6-3828f31268bf" />
 
 ---
 
