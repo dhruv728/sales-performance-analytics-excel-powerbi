@@ -6,7 +6,7 @@ An end-to-end data analytics project demonstrating data extraction, data cleanin
 
 ## 📸 Dashboard Preview
 
-![Dashboard Overview](images/dashboard_overview.png)
+![Dashboard Overview](images/dashboard_overview (1).png)
 
 ---
 
